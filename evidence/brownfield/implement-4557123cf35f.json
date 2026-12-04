@@ -1,0 +1,9 @@
+{
+  "artifact": {
+    "candidate_sha256": "dd64421a65fd4b6135475c1390d82979ed0af45e6eff60ecbd4da22122649f25",
+    "source": "recorded repair artifact"
+  },
+  "inputs": {
+    "design": "8bfce2d584079c8673536b032f7de6083518b5e57268a83023668ff4ab6b344c"
+  }
+}

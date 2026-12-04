@@ -1,0 +1,6 @@
+{
+  "alias": "cedar-hop_47",
+  "destination": "https://example.org",
+  "redirects": 4,
+  "expected_clicks": 4
+}

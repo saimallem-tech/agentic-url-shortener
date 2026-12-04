@@ -1,0 +1,12 @@
+{
+  "artifact": {
+    "design": "After clarification, report total successful redirects only. Keep visitor identities, IP addresses, and cookies out of analytics.",
+    "tests": [
+      "test_shortener.ShortenerTests.test_analytics_is_aggregate_only"
+    ],
+    "release": "local prototype package"
+  },
+  "inputs": {
+    "validate": "6f9be46b736fe555793aa773ff97fb5c4fc50f6974fc15b540052b5521ce8636"
+  }
+}

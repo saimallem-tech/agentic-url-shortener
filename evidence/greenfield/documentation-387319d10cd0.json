@@ -1,0 +1,13 @@
+{
+  "artifact": {
+    "design": "Use HTTP endpoints and SQLite with unique aliases and atomic click increments. Reject malformed destinations and duplicate aliases.",
+    "tests": [
+      "test_shortener.ShortenerTests.test_create_redirect_analytics",
+      "test_shortener.ShortenerTests.test_invalid_and_duplicate"
+    ],
+    "release": "local prototype package"
+  },
+  "inputs": {
+    "validate": "2916daa64168a63edd18d0fac0e1f52b50d052b70280c4dc6d9d377132dac0f9"
+  }
+}

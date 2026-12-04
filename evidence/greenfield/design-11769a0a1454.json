@@ -1,0 +1,6 @@
+{
+  "artifact": "Use HTTP endpoints and SQLite with unique aliases and atomic click increments. Reject malformed destinations and duplicate aliases.",
+  "inputs": {
+    "requirements": "b55d38b7eb6924bbfe833e63a4119385dab1070c02ecf0b1174cc995f0de6e53"
+  }
+}

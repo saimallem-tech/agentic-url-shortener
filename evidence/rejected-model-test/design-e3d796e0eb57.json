@@ -1,0 +1,31 @@
+{
+  "artifact": {
+    "reference_design": "The demo baseline has a nullable expiration field but ignores it during redirects. Add an expiry predicate to the atomic redirect/count operation. Preserve non-expiring links and old counts.",
+    "live_proposal": {
+      "acceptance": [
+        "A link with no expiration returns HTTP 302 with Location set to https://example.org on each of three requests. Its click count increases from 2 to 5.",
+        "A link with an expiration timestamp redirects only while the current time is strictly before that timestamp.",
+        "At and after expiration, the link returns HTTP 404 and its click count stays unchanged."
+      ],
+      "design": "Seed an isolated legacy link with a null expiration and two historical clicks. Disable automatic redirect following and send three GET requests to its short URL. Verify the status and Location header on each response, then read the stored click count. Apply the expiration predicate in the same atomic operation that increments the click count, using expiration > current time for links with an expiration timestamp.",
+      "risks": [
+        "Following redirects automatically can hide the shortener's response status and Location header.",
+        "Clock precision mismatches can produce incorrect behavior at the expiration boundary."
+      ],
+      "test": {
+        "alias": "quartz-trail_47",
+        "destination": "https://example.org",
+        "redirects": 3,
+        "expected_clicks": 5
+      },
+      "change": {
+        "operation": "enforce_redirect_expiry",
+        "allow_missing_expiry": true,
+        "expiry_comparison": ">"
+      }
+    }
+  },
+  "inputs": {
+    "requirements": "3745b8e454589f25f6299d567957364da48d812af2fed45ded007d196091b7c5"
+  }
+}

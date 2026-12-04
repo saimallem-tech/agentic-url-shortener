@@ -1,0 +1,6 @@
+{
+  "artifact": "After clarification, report total successful redirects only. Keep visitor identities, IP addresses, and cookies out of analytics.",
+  "inputs": {
+    "requirements": "78f6d532728f93640a33bfe09e9f6b675b040657401684cf786fdb71d8309b0d"
+  }
+}

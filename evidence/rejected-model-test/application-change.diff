@@ -1,0 +1,13 @@
+--- before/shortener.py
++++ after/shortener.py
+@@ -43,8 +43,8 @@
+     def redirect(self, alias, now=None):
+         with closing(self.connect()) as db:
+             return db.execute(
+-                "UPDATE links SET clicks=clicks+1 WHERE alias=? RETURNING url",
+-                (alias,),
++                "UPDATE links SET clicks=clicks+1 WHERE alias=? AND (expires IS NULL OR expires>?) RETURNING url",
++                (alias, time.time() if now is None else now),
+             ).fetchone()
+ 
+     def stats(self, alias):

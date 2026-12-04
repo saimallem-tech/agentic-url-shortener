@@ -1,0 +1,34 @@
+{
+  "artifact": {
+    "design": {
+      "reference_design": "Use HTTP endpoints and SQLite with unique aliases and atomic click increments. Reject malformed destinations and duplicate aliases.",
+      "live_proposal": {
+        "acceptance": [
+          "Creating the short link returns a successful HTTP response and a short URL for the requested alias.",
+          "Each of four GET requests to the short URL returns an HTTP redirect with Location exactly equal to https://example.org.",
+          "After all four redirect responses complete, the analytics endpoint reports exactly 4 total clicks for the alias."
+        ],
+        "design": "Use an isolated test database and the service's existing HTTP endpoints. Create the link, then make four sequential GET requests to the returned short URL with automatic redirect following disabled. Check each response status and Location header, then read the aggregate click count for the alias.",
+        "risks": [
+          "Reusing a database can cause an alias collision or carry over clicks from an earlier run.",
+          "Automatic redirect following can hide the shortener's response and introduce an external network dependency."
+        ],
+        "test": {
+          "alias": "cedar-hop_47",
+          "destination": "https://example.org",
+          "redirects": 4,
+          "expected_clicks": 4
+        }
+      }
+    },
+    "tests": [
+      "test_shortener.ShortenerTests.test_create_redirect_analytics",
+      "test_shortener.ShortenerTests.test_invalid_and_duplicate",
+      "test_shortener.ShortenerTests.test_generated_contract"
+    ],
+    "release": "local prototype package"
+  },
+  "inputs": {
+    "validate": "265b863d83f328fff1a158904b4068e8173b5a1df16bd3cffd8dea701c84532f"
+  }
+}

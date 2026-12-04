@@ -1,0 +1,27 @@
+{
+  "artifact": {
+    "tests": [
+      {
+        "test": "test_shortener.ShortenerTests.test_create_redirect_analytics"
+      },
+      {
+        "test": "test_shortener.ShortenerTests.test_expiration_preserves_analytics"
+      },
+      {
+        "test": "test_shortener.ShortenerTests.test_redirect_expiration_boundary"
+      },
+      {
+        "test": "test_shortener.ShortenerTests.test_generated_contract"
+      }
+    ],
+    "generated_contract": {
+      "alias": "quartz-trail_47",
+      "destination": "https://example.org",
+      "redirects": 3,
+      "expected_clicks": 5
+    }
+  },
+  "inputs": {
+    "design": "e3d796e0eb577806ac7be18308767e8539006586c8ec7776249f4deb85441781"
+  }
+}

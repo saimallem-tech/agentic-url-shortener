@@ -1,0 +1,25 @@
+test_create_redirect_analytics (test_shortener.ShortenerTests) ... ok
+test_expiration_preserves_analytics (test_shortener.ShortenerTests) ... FAIL
+test_redirect_expiration_boundary (test_shortener.ShortenerTests) ... FAIL
+test_generated_contract (test_shortener.ShortenerTests) ... ok
+
+======================================================================
+FAIL: test_expiration_preserves_analytics (test_shortener.ShortenerTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/p9/59f316r132ng6d3qz3vtgz900000gn/T/tmpsh1alvxh/test_shortener.py", line 55, in test_expiration_preserves_analytics
+    self.assertIsNone(store.redirect(alias, now=float("inf")))
+AssertionError: ('https://example.org',) is not None
+
+======================================================================
+FAIL: test_redirect_expiration_boundary (test_shortener.ShortenerTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/p9/59f316r132ng6d3qz3vtgz900000gn/T/tmpsh1alvxh/test_shortener.py", line 48, in test_redirect_expiration_boundary
+    self.assertIsNone(store.redirect(alias, now=expires))
+AssertionError: ('https://example.org',) is not None
+
+----------------------------------------------------------------------
+Ran 4 tests in 2.036s
+
+FAILED (failures=2)

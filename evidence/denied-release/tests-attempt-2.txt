@@ -1,0 +1,7 @@
+test_create_redirect_analytics (test_shortener.ShortenerTests) ... ok
+test_expiration_preserves_analytics (test_shortener.ShortenerTests) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 1.017s
+
+OK

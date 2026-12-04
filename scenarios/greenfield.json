@@ -1,0 +1,1 @@
+{"request":"Build a local short-link service with creation, redirect, and aggregate click analytics.","design":"Use HTTP endpoints and SQLite with unique aliases and atomic click increments. Reject malformed destinations and duplicate aliases.","tests":["test_shortener.ShortenerTests.test_create_redirect_analytics","test_shortener.ShortenerTests.test_invalid_and_duplicate"]}

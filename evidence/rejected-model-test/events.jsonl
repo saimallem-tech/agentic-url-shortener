@@ -1,0 +1,35 @@
+{"event": "graph", "elapsed_seconds": 0.0, "dependencies": {"requirements": [], "design": ["requirements"], "implement": ["design"], "test_plan": ["design"], "validate": ["implement", "test_plan"], "documentation": ["validate"], "release_review": ["documentation"]}, "resumed": false, "scenario": "brownfield", "mode": "live planning"}
+{"event": "stage_completed", "elapsed_seconds": 0.0, "stage": "requirements", "revision": "3745b8e454589f25f6299d567957364da48d812af2fed45ded007d196091b7c5", "inputs": {}}
+{"event": "model_plan_received", "elapsed_seconds": 9.206}
+{"event": "stage_completed", "elapsed_seconds": 9.206, "stage": "design", "revision": "e3d796e0eb577806ac7be18308767e8539006586c8ec7776249f4deb85441781", "inputs": {"requirements": "3745b8e454589f25f6299d567957364da48d812af2fed45ded007d196091b7c5"}}
+{"event": "approval", "elapsed_seconds": 9.207, "gate": "implementation", "approved": false, "snapshot": {"requirements": "3745b8e454589f25f6299d567957364da48d812af2fed45ded007d196091b7c5", "design": "e3d796e0eb577806ac7be18308767e8539006586c8ec7776249f4deb85441781"}}
+{"event": "safe_stop", "elapsed_seconds": 9.207, "reason": "Stopped at implementation approval"}
+{"event": "graph", "elapsed_seconds": 0.0, "dependencies": {"requirements": [], "design": ["requirements"], "implement": ["design"], "test_plan": ["design"], "validate": ["implement", "test_plan"], "documentation": ["validate"], "release_review": ["documentation"]}, "resumed": true, "scenario": "brownfield", "mode": "live planning"}
+{"event": "stage_reused", "elapsed_seconds": 0.0, "stage": "requirements", "revision": "3745b8e454589f25f6299d567957364da48d812af2fed45ded007d196091b7c5"}
+{"event": "stage_reused", "elapsed_seconds": 0.001, "stage": "design", "revision": "e3d796e0eb577806ac7be18308767e8539006586c8ec7776249f4deb85441781"}
+{"event": "approval", "elapsed_seconds": 0.001, "gate": "implementation", "approved": true, "snapshot": {"requirements": "3745b8e454589f25f6299d567957364da48d812af2fed45ded007d196091b7c5", "design": "e3d796e0eb577806ac7be18308767e8539006586c8ec7776249f4deb85441781"}}
+{"event": "change_compiled", "elapsed_seconds": 0.001, "operation": "enforce_redirect_expiry", "candidate_sha256": "dd64421a65fd4b6135475c1390d82979ed0af45e6eff60ecbd4da22122649f25"}
+{"event": "stage_completed", "elapsed_seconds": 0.002, "stage": "implement", "revision": "f807724d06fe1daf2e97afe665cb5cd45d6349c3f091f9ebc363cfb9fde968ae", "inputs": {"design": "e3d796e0eb577806ac7be18308767e8539006586c8ec7776249f4deb85441781"}}
+{"event": "stage_completed", "elapsed_seconds": 0.002, "stage": "test_plan", "revision": "9875f1c2d707b396d5d04e3f3358d8dd582cfb03a8ff8d4370a3d7e132a87cc0", "inputs": {"design": "e3d796e0eb577806ac7be18308767e8539006586c8ec7776249f4deb85441781"}}
+{"event": "validation", "elapsed_seconds": 2.094, "attempt": 1, "exit_code": 1}
+{"event": "retry", "elapsed_seconds": 2.094, "reason": "Regression test failed", "fallback": "Apply compiled model change"}
+{"event": "replan", "elapsed_seconds": 2.094, "invalidated": ["implement"], "changed_stage": "implement"}
+{"event": "stage_completed", "elapsed_seconds": 2.095, "stage": "implement", "revision": "ab65ed85a3802d42df004d9ccfa0f7ff222a09d6f791469775fa7562472c89fc", "inputs": {"design": "e3d796e0eb577806ac7be18308767e8539006586c8ec7776249f4deb85441781"}}
+{"event": "validation", "elapsed_seconds": 4.199, "attempt": 2, "exit_code": 1}
+{"event": "rollback", "elapsed_seconds": 4.2, "scope": "isolated candidate", "baseline_sha256": "e8204060c8fe1ba92f948e474ccfb0d74b3c1003cb757eba18c259966b013a78"}
+{"event": "safe_stop", "elapsed_seconds": 4.2, "reason": "Validation failed after retry"}
+{"event": "graph", "elapsed_seconds": 0.0, "dependencies": {"requirements": [], "design": ["requirements"], "implement": ["design"], "test_plan": ["design"], "validate": ["implement", "test_plan"], "documentation": ["validate"], "release_review": ["documentation"]}, "resumed": true, "scenario": "brownfield", "mode": "live planning"}
+{"event": "stage_reused", "elapsed_seconds": 0.0, "stage": "requirements", "revision": "3745b8e454589f25f6299d567957364da48d812af2fed45ded007d196091b7c5"}
+{"event": "stage_reused", "elapsed_seconds": 0.001, "stage": "design", "revision": "e3d796e0eb577806ac7be18308767e8539006586c8ec7776249f4deb85441781"}
+{"event": "approval", "elapsed_seconds": 0.001, "gate": "implementation", "approved": true, "snapshot": {"requirements": "3745b8e454589f25f6299d567957364da48d812af2fed45ded007d196091b7c5", "design": "e3d796e0eb577806ac7be18308767e8539006586c8ec7776249f4deb85441781", "test_plan": "9875f1c2d707b396d5d04e3f3358d8dd582cfb03a8ff8d4370a3d7e132a87cc0", "implement": "ab65ed85a3802d42df004d9ccfa0f7ff222a09d6f791469775fa7562472c89fc"}}
+{"event": "change_compiled", "elapsed_seconds": 0.001, "operation": "enforce_redirect_expiry", "candidate_sha256": "dd64421a65fd4b6135475c1390d82979ed0af45e6eff60ecbd4da22122649f25"}
+{"event": "replan", "elapsed_seconds": 0.002, "invalidated": ["implement"], "changed_stage": "implement"}
+{"event": "stage_completed", "elapsed_seconds": 0.002, "stage": "implement", "revision": "f807724d06fe1daf2e97afe665cb5cd45d6349c3f091f9ebc363cfb9fde968ae", "inputs": {"design": "e3d796e0eb577806ac7be18308767e8539006586c8ec7776249f4deb85441781"}}
+{"event": "stage_reused", "elapsed_seconds": 0.002, "stage": "test_plan", "revision": "9875f1c2d707b396d5d04e3f3358d8dd582cfb03a8ff8d4370a3d7e132a87cc0"}
+{"event": "validation", "elapsed_seconds": 2.091, "attempt": 1, "exit_code": 1}
+{"event": "retry", "elapsed_seconds": 2.091, "reason": "Regression test failed", "fallback": "Apply compiled model change"}
+{"event": "replan", "elapsed_seconds": 2.092, "invalidated": ["implement"], "changed_stage": "implement"}
+{"event": "stage_completed", "elapsed_seconds": 2.092, "stage": "implement", "revision": "ab65ed85a3802d42df004d9ccfa0f7ff222a09d6f791469775fa7562472c89fc", "inputs": {"design": "e3d796e0eb577806ac7be18308767e8539006586c8ec7776249f4deb85441781"}}
+{"event": "validation", "elapsed_seconds": 4.203, "attempt": 2, "exit_code": 1}
+{"event": "rollback", "elapsed_seconds": 4.203, "scope": "isolated candidate", "baseline_sha256": "e8204060c8fe1ba92f948e474ccfb0d74b3c1003cb757eba18c259966b013a78"}
+{"event": "safe_stop", "elapsed_seconds": 4.204, "reason": "Validation failed after retry"}

@@ -1,0 +1,9 @@
+{
+  "artifact": {
+    "approved": true,
+    "candidate_sha256": "dd64421a65fd4b6135475c1390d82979ed0af45e6eff60ecbd4da22122649f25"
+  },
+  "inputs": {
+    "documentation": "bf39df4a155771c3f34f36081f9ddb48bf39161da14de60d3957d54d971ea142"
+  }
+}

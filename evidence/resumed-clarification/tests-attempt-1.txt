@@ -1,0 +1,6 @@
+test_analytics_is_aggregate_only (test_shortener.ShortenerTests) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.507s
+
+OK

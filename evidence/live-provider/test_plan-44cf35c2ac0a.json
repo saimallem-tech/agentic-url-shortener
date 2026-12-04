@@ -1,0 +1,24 @@
+{
+  "artifact": {
+    "tests": [
+      {
+        "test": "test_shortener.ShortenerTests.test_create_redirect_analytics"
+      },
+      {
+        "test": "test_shortener.ShortenerTests.test_invalid_and_duplicate"
+      },
+      {
+        "test": "test_shortener.ShortenerTests.test_generated_contract"
+      }
+    ],
+    "generated_contract": {
+      "alias": "cedar-hop_47",
+      "destination": "https://example.org",
+      "redirects": 4,
+      "expected_clicks": 4
+    }
+  },
+  "inputs": {
+    "design": "8e2a67ff6aeae8e61b9291d2582f16bd4abbb2e37194294d7a1c74acdf7f06ea"
+  }
+}

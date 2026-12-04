@@ -1,0 +1,9 @@
+{
+  "artifact": {
+    "candidate_sha256": "dd64421a65fd4b6135475c1390d82979ed0af45e6eff60ecbd4da22122649f25",
+    "source": "compiled model change"
+  },
+  "inputs": {
+    "design": "e3d796e0eb577806ac7be18308767e8539006586c8ec7776249f4deb85441781"
+  }
+}

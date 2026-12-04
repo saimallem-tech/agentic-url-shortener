@@ -1,0 +1,7 @@
+{
+  "success": true,
+  "retries": 1,
+  "rollbacks": 0,
+  "recovery_seconds": 2.113,
+  "duration_seconds": 4.206
+}

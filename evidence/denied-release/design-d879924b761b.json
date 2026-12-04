@@ -1,0 +1,6 @@
+{
+  "artifact": "The demo baseline has a nullable expiration field but ignores it during redirects. Add an expiry predicate to the atomic redirect/count operation. Preserve non-expiring links and old counts.",
+  "inputs": {
+    "requirements": "3745b8e454589f25f6299d567957364da48d812af2fed45ded007d196091b7c5"
+  }
+}

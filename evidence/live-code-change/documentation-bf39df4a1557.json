@@ -1,0 +1,41 @@
+{
+  "artifact": {
+    "design": {
+      "reference_design": "The demo baseline has a nullable expiration field but ignores it during redirects. Add an expiry predicate to the atomic redirect/count operation. Preserve non-expiring links and old counts.",
+      "live_proposal": {
+        "acceptance": [
+          "A link with an expiration timestamp in the future redirects every time and records exactly one click per redirect.",
+          "A legacy link with no expiration timestamp remains available and retains its historical click count.",
+          "A link is unavailable at and after its expiration timestamp. Requests at those times leave its click count unchanged."
+        ],
+        "design": "Add an eligibility predicate to the existing atomic redirect and click-count operation. A link is eligible when its expiration is missing or its expiration timestamp is strictly greater than the current time. For the positive HTTP contract test, start with a fresh alias and zero clicks. Use a fixed test clock before the link's expiration, request the short URL four times with automatic redirect following disabled, assert the redirect status and exact Location header on each response, and verify the final click count.",
+        "risks": [
+          "A non-strict comparison would allow a redirect at the exact expiration timestamp.",
+          "A predicate that omits the missing-expiration case would make legacy links unavailable.",
+          "Checking expiration separately from the click update could let requests increment counts after expiration."
+        ],
+        "test": {
+          "alias": "cedar-orbit_47",
+          "destination": "https://example.org",
+          "redirects": 4,
+          "expected_clicks": 4
+        },
+        "change": {
+          "operation": "enforce_redirect_expiry",
+          "allow_missing_expiry": true,
+          "expiry_comparison": ">"
+        }
+      }
+    },
+    "tests": [
+      "test_shortener.ShortenerTests.test_create_redirect_analytics",
+      "test_shortener.ShortenerTests.test_expiration_preserves_analytics",
+      "test_shortener.ShortenerTests.test_redirect_expiration_boundary",
+      "test_shortener.ShortenerTests.test_generated_contract"
+    ],
+    "release": "local prototype package"
+  },
+  "inputs": {
+    "validate": "ae70e2ec8e7212078d317c636fdb9048c30242f786b32e970a873000c05f992f"
+  }
+}

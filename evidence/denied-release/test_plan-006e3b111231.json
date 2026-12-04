@@ -1,0 +1,13 @@
+{
+  "artifact": [
+    {
+      "test": "test_shortener.ShortenerTests.test_create_redirect_analytics"
+    },
+    {
+      "test": "test_shortener.ShortenerTests.test_expiration_preserves_analytics"
+    }
+  ],
+  "inputs": {
+    "design": "d879924b761b24cc4fd68b53a57d396068fcf6643d3738e204c1a5c381c4b5e5"
+  }
+}

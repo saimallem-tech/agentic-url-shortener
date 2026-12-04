@@ -1,0 +1,7 @@
+{
+  "artifact": {
+    "request": "Add expiration without breaking existing short links or clearing historical analytics.",
+    "decision": "aggregate"
+  },
+  "inputs": {}
+}

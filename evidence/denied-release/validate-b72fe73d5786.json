@@ -1,0 +1,10 @@
+{
+  "artifact": {
+    "attempts": 2,
+    "passed": true
+  },
+  "inputs": {
+    "implement": "e244a214cb96b1d4afab416439c04ecdde0a479a4d41d857f1af0a8e0e987acc",
+    "test_plan": "006e3b11123163d5231cd5c2843522fcfed8d69e9ccfe72db3d40b1e66266704"
+  }
+}

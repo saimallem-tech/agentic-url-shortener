@@ -1,0 +1,27 @@
+{
+  "artifact": {
+    "tests": [
+      {
+        "test": "test_shortener.ShortenerTests.test_create_redirect_analytics"
+      },
+      {
+        "test": "test_shortener.ShortenerTests.test_expiration_preserves_analytics"
+      },
+      {
+        "test": "test_shortener.ShortenerTests.test_redirect_expiration_boundary"
+      },
+      {
+        "test": "test_shortener.ShortenerTests.test_generated_contract"
+      }
+    ],
+    "generated_contract": {
+      "alias": "cedar-orbit_47",
+      "destination": "https://example.org",
+      "redirects": 4,
+      "expected_clicks": 4
+    }
+  },
+  "inputs": {
+    "design": "a60a833a55641b2d02ed355cb28b6fd8e086e3b10359df87e8e67ce25fc125b8"
+  }
+}

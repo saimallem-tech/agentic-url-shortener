@@ -1,0 +1,9 @@
+{
+  "artifact": {
+    "candidate_sha256": "e8204060c8fe1ba92f948e474ccfb0d74b3c1003cb757eba18c259966b013a78",
+    "source": "recorded agent artifact"
+  },
+  "inputs": {
+    "design": "d879924b761b24cc4fd68b53a57d396068fcf6643d3738e204c1a5c381c4b5e5"
+  }
+}

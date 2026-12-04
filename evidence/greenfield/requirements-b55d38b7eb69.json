@@ -1,0 +1,7 @@
+{
+  "artifact": {
+    "request": "Build a local short-link service with creation, redirect, and aggregate click analytics.",
+    "decision": "aggregate"
+  },
+  "inputs": {}
+}

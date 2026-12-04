@@ -1,0 +1,23 @@
+test_create_redirect_analytics (test_shortener.ShortenerTests) ... ok
+test_expiration_preserves_analytics (test_shortener.ShortenerTests) ... ok
+test_redirect_expiration_boundary (test_shortener.ShortenerTests) ... ok
+test_generated_contract (test_shortener.ShortenerTests) ... FAIL
+
+======================================================================
+FAIL: test_generated_contract (test_shortener.ShortenerTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/p9/59f316r132ng6d3qz3vtgz900000gn/T/tmpco4euxwd/test_shortener.py", line 70, in test_generated_contract
+    self.assertEqual(json.loads(body), {"clicks": spec["expected_clicks"]})
+AssertionError: {'clicks': 3} != {'clicks': 5}
+- {'clicks': 3}
+?            ^
+
++ {'clicks': 5}
+?            ^
+
+
+----------------------------------------------------------------------
+Ran 4 tests in 2.042s
+
+FAILED (failures=1)

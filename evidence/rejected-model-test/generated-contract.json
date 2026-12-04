@@ -1,0 +1,6 @@
+{
+  "alias": "quartz-trail_47",
+  "destination": "https://example.org",
+  "redirects": 3,
+  "expected_clicks": 5
+}

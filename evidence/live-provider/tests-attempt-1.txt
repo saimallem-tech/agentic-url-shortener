@@ -1,0 +1,8 @@
+test_create_redirect_analytics (test_shortener.ShortenerTests) ... ok
+test_invalid_and_duplicate (test_shortener.ShortenerTests) ... ok
+test_generated_contract (test_shortener.ShortenerTests) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.536s
+
+OK
